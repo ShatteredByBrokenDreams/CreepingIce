@@ -1,0 +1,17 @@
+focus_tree = {
+    id = UE_focus_tree
+    country = {
+        factor = 0
+        modifier = { add = 10 tag = NEW }
+    }
+    focus = {
+        id = UE_example_focus
+        icon = GFX_goal_generic_construct_civ
+        x = 5
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 50
+        }
+    }
+}

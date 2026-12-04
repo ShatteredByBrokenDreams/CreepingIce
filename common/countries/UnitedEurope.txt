@@ -1,0 +1,3 @@
+graphical_culture = default_gfx
+graphical_culture_2d = default_2d
+color = rgb { 0 51 153 }
